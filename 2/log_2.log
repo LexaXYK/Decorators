@@ -1,0 +1,16 @@
+[2025-08-11 20:26:47] Function: hello_world
+Arguments: args=(), kwargs={}
+Result: Hello World
+----------------------------------------
+[2025-08-11 20:26:47] Function: summator
+Arguments: args=(2, 2), kwargs={}
+Result: 4
+----------------------------------------
+[2025-08-11 20:26:47] Function: div
+Arguments: args=(6, 2), kwargs={}
+Result: 3.0
+----------------------------------------
+[2025-08-11 20:26:47] Function: summator
+Arguments: args=(4.3,), kwargs={'b': 2.2}
+Result: 6.5
+----------------------------------------
